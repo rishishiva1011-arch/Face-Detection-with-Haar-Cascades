@@ -131,15 +131,27 @@ finally:
 
 ### INPUT IMAGES :
 
+<img width="948" height="1260" alt="image" src="https://github.com/user-attachments/assets/5821ecef-50b8-4d28-9535-499c0f3bb69b" />
+
+
+## ROI :
+
+<img width="966" height="1287" alt="image" src="https://github.com/user-attachments/assets/79fc1bd7-c91c-4b4f-b288-55ddbdfc7d80" />
 
 
 ### FACE DETECTION :
 
+<img width="1176" height="1566" alt="image" src="https://github.com/user-attachments/assets/be54856e-42d2-4b42-b15a-9713ebcebf90" />
+
 
 ### EYE DETECTION :
 
+<img width="1170" height="1575" alt="image" src="https://github.com/user-attachments/assets/7388a32d-c3ba-444c-bd12-77e1029816e5" />
+
 
 ### LIVE CAMERA FACE DETECTION : 
+
+<img width="1230" height="978" alt="image" src="https://github.com/user-attachments/assets/f4588045-d206-4f5b-ae28-c6ddce4bbbaa" />
 
 
 ### Result :
